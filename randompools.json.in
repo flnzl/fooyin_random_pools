@@ -1,0 +1,8 @@
+{
+    "Name" : "Random Pools",
+    "Version" : "0.1.0",
+    "Author" : "flnzl",
+    "License" : [ "GPL-3.0-or-later" ],
+    "Category" : "Playlists",
+    "Description" : "Refills playlists with random picks from query-defined pools"
+}
